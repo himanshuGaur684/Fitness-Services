@@ -41,7 +41,6 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onDestroy() {
-//        stopService(startedServiceIntent)
         Log.d("startService", "onDestroy: ")
         super.onDestroy()
     }
